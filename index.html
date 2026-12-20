@@ -649,7 +649,7 @@ PF.init({"m22":[29100,29950,30800,31650,32500,33350,34350,35350,36350,37350,3835
  $("start").onclick=function(){$("inputs").scrollIntoView({behavior:"smooth",block:"center"});setTimeout(function(){$("basic").focus({preventScroll:true})},600)};
  $("reset").onclick=function(){$("out").style.display="none";$("basic").value="";checkBasic();syncSlider();$("inputs").scrollIntoView({behavior:"smooth",block:"center"})};
  fillGrades();
- if(inFrame){$("print").style.display="none";$("dl-stmt-p").textContent="Printing works when the app is opened from its own link.";}
+ if(inFrame){$("print").style.display="none";$("dl-stmt-p").textContent="Printing works when the app is opened from its own link.";$("dl-xlsx").disabled=true;$("dl-xlsx").parentNode.querySelector("p").textContent="The download works when the app is opened from its own link.";}
 })();
 </script>
 </body>
